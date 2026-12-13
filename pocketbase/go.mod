@@ -3,7 +3,7 @@ module github.com/lsherman98/openx/pocketbase
 go 1.27.0
 
 require (
-	github.com/getsentry/sentry-go v0.50.0
+	github.com/getsentry/sentry-go v0.50.1
 	github.com/joho/godotenv v1.5.1
 	github.com/pocketbase/pocketbase v0.40.5
 	github.com/spf13/cobra v1.10.2
